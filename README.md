@@ -27,7 +27,7 @@ Game Test Agent lets LLM agents **do the work of a game QA tester**: a master ag
 
 It ships with a **built-in demo RPG containing 3 planted bugs**, so you can watch the full loop run end-to-end without owning any real game. Switch one config flag and it controls a **real game window** via PyAutoGUI instead.
 
-> 📝 **Technical deep dive:** [When an LLM gateway 400 caused a missed HP=-3 bug — and the deterministic fallback that fixed it](https://github.com/xionghuazhou/game-test-agent/discussions/3) · [article source](docs/blog/negative-hp-bug-fallback.md)
+> 📝 **Technical deep dive:** [When an LLM gateway 400 caused a missed HP=-3 bug — and the deterministic fallback that fixed it](https://github.com/xionghuazhou/game-test-agent/discussions/3) · [article source](docs/blog/negative-hp-bug-fallback.md) · [中文版（掘金）](https://juejin.cn/spost/7713844644317495311)
 
 ## ✨ Features
 
